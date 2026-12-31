@@ -1,0 +1,91 @@
+{
+  "schema": "ittown.character_spec.v1",
+  "status": "template_only",
+  "_howto": [
+    "Use this spec for an EPISODE or non-canon/test character, or as the build spec attached to an already owner-approved protagonist identity lock.",
+    "Never fill a permanent protagonist's identity here: the source of truth is assets/protagonist/identity_lock.json and it stays closed until the owner supplies references and signs off.",
+    "Record provenance for every reference. Do not copy another creator's mesh, texture, image, script or full character design.",
+    "Set booleans to true only after the matching check was actually executed and recorded."
+  ],
+  "role": "episode_cast",
+  "name": null,
+  "non_canon": true,
+  "identity_source": {
+    "kind": "none_for_episode_cast",
+    "path": null,
+    "owner_approved": false,
+    "note": "For a protagonist candidate this must reference an approved identity_lock.json; otherwise use role episode_cast/non_canon_test."
+  },
+  "provenance": {
+    "reference_notes": [],
+    "source_urls": [],
+    "original_design_notes": null,
+    "copy_other_assets": false
+  },
+  "materials": [
+    {"key": "skin", "rgb": [0.0, 0.0, 0.0], "roughness": 0.75, "metallic": 0.0, "note": "replace with measured palette values"},
+    {"key": "primary", "rgb": [0.0, 0.0, 0.0], "roughness": 0.65, "metallic": 0.0, "note": "replace"},
+    {"key": "secondary", "rgb": [0.0, 0.0, 0.0], "roughness": 0.65, "metallic": 0.0, "note": "replace"}
+  ],
+  "proportions": {
+    "units": "metres",
+    "up_axis": "+Z",
+    "front_axis": "-Y",
+    "total_height_m": null,
+    "head": {"width": null, "depth": null, "height": null},
+    "torso": {"width": null, "depth": null, "height": null},
+    "arm": {"width": null, "depth": null, "height": null},
+    "leg": {"width": null, "depth": null, "height": null}
+  },
+  "rig": {
+    "parts": ["Head", "Torso", "ArmL", "ArmR", "LegL", "LegR"],
+    "joint_pivots_m": {
+      "Head": [0.0, 0.0, null],
+      "Torso": [0.0, 0.0, null],
+      "ArmL": [null, 0.0, null],
+      "ArmR": [null, 0.0, null],
+      "LegL": [null, 0.0, null],
+      "LegR": [null, 0.0, null]
+    },
+    "pivot_note": "Sculta coordinates: +Z up, front = -Y, metres. Exported GLB translations appear as glTF Y-up (x, z, -y)."
+  },
+  "budgets": {
+    "max_triangles": 8000,
+    "max_glb_bytes": 500000
+  },
+  "sculta": {
+    "version_verified": "0.4.7",
+    "source_file": null,
+    "glb_file": null,
+    "preview_files": [],
+    "preview_views_reviewed": [],
+    "build_command": "sculta.exe eval --scene --out <name>.glb <name>.sculta",
+    "render_command": "sculta.exe render --scene -o <view>.png --view front --size 720 <name>.sculta"
+  },
+  "export_checks": {
+    "glb_valid": false,
+    "node_names_match": false,
+    "pivots_at_joints": false,
+    "triangle_budget_met": false,
+    "bounds_measured_m": null,
+    "glb_sha256": null
+  },
+  "roblox_import": {
+    "status": "not_tested",
+    "route": null,
+    "scale_metres_to_studs_measured": null,
+    "orientation_verified": false,
+    "materials_verified": false,
+    "pivots_verified": false,
+    "rigged": false,
+    "animation_tested": false,
+    "note": "Sculta GLB -> Roblox Studio import/rig is NOT verified on this machine as of 2026-12-31. Do not upload without owner consent."
+  },
+  "approval": {
+    "owner_approved": false,
+    "approved_by": null,
+    "approved_at": null,
+    "notes": null
+  },
+  "notes": "Template only. No character identity is defined here."
+}
