@@ -1,0 +1,29 @@
+{
+  "schema": "ittown.character_profile.v1",
+  "_howto": [
+    "Copy this file to <project>/characters/profiles/<id>.json and fill it ONLY with colors/values you chose.",
+    "This describes an EPISODE / TEST character, not the permanent protagonist. Keep canon=false unless the owner-approved identity lock exists and the id is 'protagonist'.",
+    "Colours are [r, g, b] integers 0..255. gender is m|f. hairStyle is none|short|long. scale is 0.75..1.25. rig is r6.",
+    "Runtime bridge: python toolkit/characters.py compile  (writes studio/cast_profiles.luau) then verify (Studio) — a plan can then use \"preset\": \"<id>\".",
+    "Sculta build: python scripts/sculta_character.py build --profile <path> --out-dir <dir>  (writes <id>.sculta + <id>.glb + previews)."
+  ],
+  "id": "example_char",
+  "display_name": "Example Character",
+  "status": "template_only",
+  "canon": false,
+  "rig": "r6",
+  "gender": "f",
+  "skin": [218, 182, 152],
+  "torso": [58, 44, 66],
+  "arms": [58, 44, 66],
+  "legs": [30, 32, 38],
+  "shoes": [14, 14, 18],
+  "hairColor": [38, 26, 22],
+  "hairStyle": "long",
+  "accent": [196, 146, 72],
+  "scale": 1.0,
+  "sculta": null,
+  "glb": null,
+  "created_at": null,
+  "notes": "Template only. Colours are placeholders; replace with the creator's own choices."
+}
